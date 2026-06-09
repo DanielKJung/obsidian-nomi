@@ -1,0 +1,12 @@
+{
+    "id": "nomi",
+    "name": "nomi",
+    "version": "1.0.0",
+    "minAppVersion": "0.15.0",
+    "description": "Opens a quick LLM interface within Obsidian via a hotkey.",
+    "author": "Daniel Jung",
+    "authorUrl": "https://github.com/DanielKJung",
+    "isDesktopOnly": false
+}
+
+
